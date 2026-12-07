@@ -17,3 +17,7 @@ This project is my original work and demonstrates basic file handling, string ma
 
 ## Usage
 1. Run `save_password.py` to add or update an account:
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
